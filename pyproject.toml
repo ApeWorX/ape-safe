@@ -28,7 +28,7 @@ requires-python = ">=3.10"
 dependencies = [
     "eip712>=0.3,<0.4",
     "eth-ape>=0.8.43,<0.9",
-    "eth-utils>=2.1.0,<6",
+    "eth-utils>=2.1.0,<7",
     "pydantic>=2.10.2,<3",
     "requests>=2.31.0,<3",
     "requests-ratelimiter>=0.7,<1",
